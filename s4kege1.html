@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кеге: балкон отеля</title>
+<style>
+  body { margin:0; background:#0d1117; color:#e6edf3; font-family:'Segoe UI',Arial,sans-serif; padding:16px; }
+  .wrap { max-width:680px; margin:0 auto; }
+  h1 { color:#58a6ff; font-size:1.5em; margin:10px 0; }
+  h2 { color:#f0883e; font-size:1.2em; margin:14px 0 6px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:12px; padding:16px; margin:12px 0; }
+  .tag { display:inline-block; background:#1f6feb33; color:#58a6ff; border-radius:8px; padding:2px 10px; font-size:0.8em; margin:2px 4px 2px 0; }
+  p { line-height:1.55; }
+  .btn { display:block; width:100%; box-sizing:border-box; background:#21262d; color:#e6edf3; border:1px solid #30363d;
+        border-radius:10px; padding:13px 14px; margin:8px 0; font-size:1em; cursor:pointer; text-align:left; }
+  .btn:hover { background:#30363d; border-color:#58a6ff; }
+  .nav { margin-top:16px; }
+  .back { color:#8b949e; font-size:0.9em; }
+  a.back { text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="card"><h1>Кеге на балконе</h1>
+<p>Второй раз за год вы стоите на этом балконе. Тогда после разгрома 6:16 он впервые заговорил
+с тобой как с равным. Теперь он молчит, глядя на огни города, и держит энергетик — второй,
+тот, который ты протянул ему без слов.</p>
+<p><b>Кеге:</b> «Слышал слухи про тебя. Не буду переспрашивать — сам знаешь, о чём они.
+Одно скажу. Если после мейджора решишь уйти — скажи мне первым. Не в твиттере. Мне».</p>
+</div><!-- ЭФФЕКТЫ ВЫБОРА:
+  'Скажу первым' -> доверие Кеге +2, на финальном разговоре он откроется полностью
+  'После мейджора решим' -> нейтрально, Кеге останется в неведении
+  'А ты сам как думаешь?' -> доверие +1, но Кеге услышит в этом уклонение
+Никаких подписей на кнопках — выбор сделаешь наощупь. -->
+<div class="nav"><button class="btn" onclick="location.href='s4stage.html'">«Скажу первым. Ты был первым, кто поверил в меня»</button><button class="btn" onclick="location.href='s4stage.html'">«После мейджора всё решится само. Не хочу думать об этом сейчас»</button><button class="btn" onclick="location.href='s4stage.html'">«А ты сам как думаешь — я похож на того, кто уйдёт тихо?»</button></div>
+</div>
+</body>
+</html>

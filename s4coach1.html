@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Разговор с тренером</title>
+<style>
+  body { margin:0; background:#0d1117; color:#e6edf3; font-family:'Segoe UI',Arial,sans-serif; padding:16px; }
+  .wrap { max-width:680px; margin:0 auto; }
+  h1 { color:#58a6ff; font-size:1.5em; margin:10px 0; }
+  h2 { color:#f0883e; font-size:1.2em; margin:14px 0 6px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:12px; padding:16px; margin:12px 0; }
+  .tag { display:inline-block; background:#1f6feb33; color:#58a6ff; border-radius:8px; padding:2px 10px; font-size:0.8em; margin:2px 4px 2px 0; }
+  p { line-height:1.55; }
+  .btn { display:block; width:100%; box-sizing:border-box; background:#21262d; color:#e6edf3; border:1px solid #30363d;
+        border-radius:10px; padding:13px 14px; margin:8px 0; font-size:1em; cursor:pointer; text-align:left; }
+  .btn:hover { background:#30363d; border-color:#58a6ff; }
+  .nav { margin-top:16px; }
+  .back { color:#8b949e; font-size:0.9em; }
+  a.back { text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="card"><h1>Тренер: план на групповой этап</h1>
+<p>Ночью перед стартом он разложил на столе три планшета: opponents, карты, винрейты.</p>
+<p><b>Тренер:</b> «Групповой этап — три матча. Первый мы берём на пейстлах, где мы дома.
+Второй — опасный, там нас будут разбирать через экономику. Третий решает всё.
+И вопрос, который мне не нравится: кто принимает коллы на пистолетных раундах? Я уже не успеваю за всеми».</p>
+</div><!-- ЭФФЕКТЫ ВЫБОРА:
+  'Ты, как всегда' -> доверие +1, но на третьем матче колл может запоздать
+  'Дай мне' -> смелость +1, риск на первых раундах, но на плей-офф коллы будут жёстче
+  'Пополам' -> контроль +1, на гранд-финале открывается нейтральный вариант решения -->
+<div class="nav"><button class="btn" onclick="location.href='s4d1.html'">«Ты, как всегда. Это твоя зона»</button><button class="btn" onclick="location.href='s4d1.html'">«Дай мне. Я готов взять пистолетные раунды на себя»</button><button class="btn" onclick="location.href='s4d1.html'">«Пополам: ты на защите, я на атаке»</button></div>
+</div>
+</body>
+</html>
